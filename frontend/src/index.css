@@ -1,0 +1,69 @@
+/* frontend/src/index.css */
+/* Global resets and base styles */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f0f2f5;
+  color: #111;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #aaa;
+}
+
+/* Message action buttons - show on hover */
+.msg-row:hover .msg-actions {
+  opacity: 1 !important;
+}
+
+/* Input focus styles */
+input:focus {
+  border-color: #25D366 !important;
+  box-shadow: 0 0 0 3px rgba(37,211,102,0.15) !important;
+}
+
+/* Typing animation */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.3; }
+}
+
+/* Smooth transitions */
+button {
+  transition: opacity 0.2s, transform 0.1s, background 0.2s;
+}
+button:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* Message bubble hover shows actions */
+.message-wrapper:hover .message-actions {
+  opacity: 1 !important;
+}

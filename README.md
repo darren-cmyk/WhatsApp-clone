@@ -1,4 +1,4 @@
-# 💬 ChatApp — WhatsApp Clone
+# 💬 ChatApp — WhatsApp Clone ( Database Management System Course Project )
 
 A full-stack WhatsApp-like messaging application built with **React**, **Node.js/Express**, **MySQL**, and **Socket.io**.
 
